@@ -97,28 +97,28 @@ alias vim='nvim'
 # 5. Git
 # ---------------------------------------------------------
 
-alias gst='git status'
-alias gaa='git add --all'
-alias gb='git branch'
-alias gba='git branch --all'
-alias gbd='git branch -d'
-alias gbD='git branch -D'
-alias gcm='git commit -m'
-alias gc!='git commit --amend'
-alias gd='git diff'
-alias gds='git diff --staged'
-alias gf='git fetch'
-alias gm='git merge'
-alias gl='git pull'
-alias gp='git push'
-alias gco='git checkout'
-alias gcb='git checkout -b'
-alias gsw='git switch'
-alias grb='git rebase'
-alias gcp='git cherry-pick'
-
-alias glo='git log --oneline --decorate --graph'
-alias glog="git log --graph --pretty=format:'%C(auto)%h%d %s %C(black)%C(bold)%cr' --abbrev-commit"
+# alias gst='git status'
+# alias gaa='git add --all'
+# alias gb='git branch'
+# alias gba='git branch --all'
+# alias gbd='git branch -d'
+# alias gbD='git branch -D'
+# alias gcm='git commit -m'
+# alias gc!='git commit --amend'
+# alias gd='git diff'
+# alias gds='git diff --staged'
+# alias gf='git fetch'
+# alias gm='git merge'
+# alias gl='git pull'
+# alias gp='git push'
+# alias gco='git checkout'
+# alias gcb='git checkout -b'
+# alias gsw='git switch'
+# alias grb='git rebase'
+# alias gcp='git cherry-pick'
+#
+# alias glo='git log --oneline --decorate --graph'
+# alias glog="git log --graph --pretty=format:'%C(auto)%h%d %s %C(black)%C(bold)%cr' --abbrev-commit"
 
 # company git
 cgit() {
