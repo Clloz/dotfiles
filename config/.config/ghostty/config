@@ -1,43 +1,111 @@
+# ==========================================
+# Window
+# ==========================================
+
 macos-titlebar-style = hidden
+
+window-padding-x = 8
+window-padding-y = 6
+
+macos-option-as-alt = true
+mouse-hide-while-typing = true
+
+# ==========================================
+# Quick Terminal
+# ==========================================
 
 quick-terminal-position = top
 quick-terminal-size = 75%
-# keybind = global:ctrl+enter=toggle_quick_terminal
+
 keybind = ctrl+enter=toggle_quick_terminal
+# keybind = global:ctrl+enter=toggle_quick_terminal
 
-keybind = alt+u=scroll_page_up
-keybind = alt+d=scroll_page_down
-
-keybind = alt+g=scroll_to_top
-keybind = alt+shift+g=scroll_to_bottom
-
-cursor-style = block
-cursor-style-blink = true
-cursor-color = #ffb473
-shell-integration-features = no-cursor
-custom-shader = shaders/cursor_thin.glsl
-custom-shader-animation = true
+# ==========================================
+# Font
+# ==========================================
 
 font-family = JetBrainsMono Nerd Font Mono
 font-size = 15
 
+adjust-cell-height = 5%
+
+# ==========================================
+# Theme
+# ==========================================
+
 theme = Custom-iTerm
 
-background-opacity = 0.85
-background-blur-radius = 20
-background-image = backgrounds/background.png
-background-image-opacity = 0.5
-
-selection-background = #454d96
 foreground = #b8b8b8
 background = #050505
 selection-background = #353b72
-# foreground = #c7c7c7
-# background = #000000
 
-term = xterm-256color
-macos-option-as-alt = true
+# ==========================================
+# Background
+# ==========================================
 
-window-padding-x = 8
-window-padding-y = 6
-adjust-cell-height = 5%
+background-opacity = 0.85
+background-blur = 20
+
+background-image = backgrounds/background.png
+background-image-opacity = 0.5
+
+# Optional
+# background-opacity-cells = true
+
+# ==========================================
+# Cursor & Shader
+# ==========================================
+
+cursor-style = block
+cursor-style-blink = true
+cursor-color = #ffb473
+
+custom-shader = shaders/cursor_thin.glsl
+custom-shader-animation = true
+
+# ==========================================
+# Terminal & Shell Integration
+# ==========================================
+
+term = xterm-ghostty
+
+shell-integration = detect
+shell-integration-features = no-cursor,ssh-env,ssh-terminfo
+
+# ==========================================
+# Vim-style Navigation
+# ==========================================
+
+keybind = alt+KeyU=scroll_page_fractional:-0.5
+keybind = alt+KeyD=scroll_page_fractional:0.5
+
+keybind = alt+g=scroll_to_top
+keybind = alt+shift+g=scroll_to_bottom
+
+# ==========================================
+# Shell Navigation
+# ==========================================
+
+keybind = alt+bracket_left=jump_to_prompt:-1
+keybind = alt+bracket_right=jump_to_prompt:1
+
+# ==========================================
+# Search
+# ==========================================
+
+keybind = super+f=start_search
+
+# ==========================================
+# Command Notifications
+# ==========================================
+
+# notify-on-command-finish = unfocused
+# notify-on-command-finish-action = no-bell,notify
+# notify-on-command-finish-after = 10s
+
+# ==========================================
+# Clipboard
+# ==========================================
+
+# copy-on-select = none
+
