@@ -25,6 +25,8 @@ keybind = ctrl+enter=toggle_quick_terminal
 # ==========================================
 
 font-family = JetBrainsMono Nerd Font Mono
+# Use Maple Mono for glyphs missing from JetBrains at the configured point size.
+font-family = Maple Mono NF CN
 font-size = 15
 
 adjust-cell-height = 5%

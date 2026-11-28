@@ -6,6 +6,7 @@
  // Animation
 const float DURATION = 0.24;
 const float MIN_MOVE_DISTANCE = 0.5;
+const float MIN_SAME_LINE_DISTANCE = 4.0;
 const float MAX_TRAIL_LENGTH = 10.0;
 
 // Thickness
@@ -83,6 +84,12 @@ const float EDGE_SOFTNESS = 0.75;
          return;
      }
 
+     // Ignore short moves on the same line, including batched typing.
+     if (abs(movement.y) < cursorHeight * 0.5 &&
+         abs(movement.x) < cursorHeight * MIN_SAME_LINE_DISTANCE) {
+         return;
+     }
+
      float elapsed = max(
          iTime - iTimeCursorChange,
          0.0
@@ -146,14 +153,9 @@ const float EDGE_SOFTNESS = 0.75;
      float perpendicularDistance =
          length(fragCoord - closest);
 
-     // Base thickness depends on movement direction.
-     // Horizontal movement -> use cursor height.
-     // Vertical movement -> use cursor width.
+     // Project an ellipse with the cursor's dimensions onto the trail normal.
      vec2 normal = vec2(-direction.y, direction.x);
-
-     float baseThickness =
-         abs(normal.x) * current.z +
-         abs(normal.y) * current.w;
+     float baseThickness = length(normal * current.zw);
 
      // Taper from thin tail to wider head.
      float thicknessFactor = mix(
