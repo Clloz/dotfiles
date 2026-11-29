@@ -3,7 +3,7 @@
 typeset -U path PATH
 
 export LANG=en_US.UTF-8
-export TERM=xterm-256color
+# export TERM=xterm-256color
 
 # XDG config
 export XDG_CONFIG_HOME="$HOME/.config"
