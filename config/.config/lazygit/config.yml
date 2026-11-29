@@ -32,7 +32,13 @@ git:
     - command: delta --{{colorScheme}} --paging=never
 
   autoRefresh: true
-  # autoFetch: false
+  autoFetch: true
+  autoDetectExternalChanges: true
+
+refresher:
+  refreshInterval: 2
+  fetchInterval: 60
+  externalChangeCheckInterval: 2
 
 os:
   editPreset: "nvim-remote"

@@ -22,3 +22,10 @@
 - Don't modify unrelated code.
 - Avoid unnecessary refactoring.
 - Minimize the scope of changes.
+- Prefer the smallest correct change that solves the problem.
+- Report unrelated issues separately instead of fixing them.
+
+## Browser Tool Policy
+
+- Prefer Chrome DevTools MCP for local browser tasks.
+- Reuse existing browser sessions and open tabs whenever possible.
